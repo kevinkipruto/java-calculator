@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quick Test Guide - Java Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            max-width: 800px;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        .step {
+            background: #f8f9fa;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .code {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 10px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .tip {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        .success {
+            background: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        .button {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Quick Test Guide - Java Calculator Program</h1>
+    
+    <div class="step">
+        <h2>🎯 Easiest Method: Use VS Code's Java Extension</h2>
+        <p>This is the simplest way to run your calculator without installing Java system-wide.</p>
+    </div>
+    
+    <div class="step">
+        <h3>Step 1: Install Java Extension Pack</h3>
+        <ol>
+            <li>Open VS Code</li>
+            <li>Press <strong>Ctrl+Shift+X</strong> to open Extensions</li>
+            <li>Search for <strong>"Java Extension Pack"</strong></li>
+            <li>Click <strong>Install</strong></li>
+        </ol>
+        <div class="tip">
+            <strong>💡 Tip:</strong> This extension pack includes everything you need to run Java in VS Code.
+        </div>
+    </div>
+    
+    <div class="step">
+        <h3>Step 2: Open the Calculator Project</h3>
+        <ol>
+            <li>In VS Code, go to <strong>File → Open Folder</strong></li>
+            <li>Navigate to: <code>C:\Users\Administrator\Documents\Cline\Test1\Test1</code></li>
+            <li>Click <strong>Select Folder</strong></li>
+        </ol>
+    </div>
+    
+    <div class="step">
+        <h3>Step 3: Run the Calculator</h3>
+        <ol>
+            <li>In the Explorer panel (left sidebar), open <code>src/App.java</code></li>
+            <li>Look for the <strong>Run</strong> button (▶️) above the <code>main</code> method</li>
+            <li>Click the <strong>Run</strong> button</li>
+            <li>VS Code will automatically download and configure a Java runtime if needed</li>
+        </ol>
+        <div class="success">
+            <strong>✅ Expected Result:</strong> A terminal will open showing the calculator menu!
+        </div>
+    </div>
+    
+    <div class="step">
+        <h3>Step 4: Test the Calculator</h3>
+        <p>When the program runs, you'll see:</p>
+        <div class="code">
+========================================<br>
+        JAVA CALCULATOR PROGRAM<br>
+========================================<br>
+<br>
+--- CALCULATOR MENU ---<br>
+1. Addition (+)<br>
+2. Subtraction (-)<br>
+3. Multiplication (*)<br>
+4. Division (/)<br>
+5. Modulo (%)<br>
+6. Power (x^y)<br>
+7. Square Root (√)<br>
+8. Absolute Value (|x|)<br>
+9. Exit<br>
+<br>
+Enter your choice (1-9):
+        </div>
+        <p>Try entering <code>1</code> for addition, then enter two numbers when prompted.</p>
+    </div>
+    
+    <div class="step">
+        <h2>🔧 Alternative: Run Test Program</h2>
+        <p>To see all calculator operations at once:</p>
+        <ol>
+            <li>Open <code>TestCalculator.java</code></li>
+            <li>Click the <strong>Run</strong> button above the <code>main</code> method</li>
+            <li>This will run all operations with sample data</li>
+        </ol>
+    </div>
+    
+    <div class="step">
+        <h2>📁 Files You Can Explore</h2>
+        <ul>
+            <li><strong>src/Calculator.java</strong> - Core calculator logic</li>
+            <li><strong>src/App.java</strong> - User interface and menu system</li>
+            <li><strong>TestCalculator.java</strong> - Test program with sample data</li>
+            <li><strong>README.md</strong> - Complete documentation</li>
+            <li><strong>INSTRUCTIONS.md</strong> - Step-by-step instructions</li>
+            <li><strong>INSTALL_JAVA.md</strong> - Java installation guide</li>
+        </ul>
+    </div>
+    
+    <div class="step">
+        <h2>🚀 Quick Test Commands</h2>
+        <p>If Java gets installed, you can also use:</p>
+        <div class="code">
+# Using batch file
+run_calculator.bat
+
+# Using PowerShell
+.\run_calculator.ps1
+        </div>
+    </div>
+    
+    <div class="step">
+        <h2>❓ Need Help?</h2>
+        <p>If you encounter issues:</p>
+        <ol>
+            <li>Check the <strong>INSTALL_JAVA.md</strong> file for detailed installation steps</li>
+            <li>Make sure the Java Extension Pack is installed in VS Code</li>
+            <li>Restart VS Code after installing extensions</li>
+            <li>Check the "Problems" panel in VS Code for any error messages</li>
+        </ol>
+    </div>
+    
+    <div class="success">
+        <h3>🎉 Your Calculator is Ready!</h3>
+        <p>The Java calculator program includes:</p>
+        <ul>
+            <li>✅ 8 mathematical operations</li>
+            <li>✅ Error handling for division by zero</li>
+            <li>✅ Input validation</li>
+            <li>✅ User-friendly menu interface</li>
+            <li>✅ Comprehensive testing</li>
+            <li>✅ Complete documentation</li>
+        </ul>
+        <p>Enjoy your calculator! 🧮</p>
+    </div>
+</body>
+</html>
